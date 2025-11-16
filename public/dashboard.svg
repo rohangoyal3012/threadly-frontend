@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="dashboardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#A855F7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E73C7E;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Monitor frame -->
+  <rect x="25" y="30" width="150" height="110" rx="8" fill="url(#dashboardGradient)" opacity="0.1" stroke="url(#dashboardGradient)" stroke-width="2"/>
+  <!-- Screen -->
+  <rect x="35" y="40" width="130" height="90" rx="5" fill="#fff" opacity="0.05"/>
+  <!-- Dashboard panels -->
+  <rect x="45" y="50" width="40" height="30" rx="4" fill="url(#dashboardGradient)" opacity="0.8"/>
+  <rect x="95" y="50" width="40" height="30" rx="4" fill="url(#dashboardGradient)" opacity="0.7"/>
+  <rect x="145" y="50" width="20" height="30" rx="4" fill="url(#dashboardGradient)" opacity="0.6"/>
+  <!-- Dashboard data rows -->
+  <line x1="45" y1="90" x2="165" y2="90" stroke="url(#dashboardGradient)" stroke-width="2" opacity="0.5"/>
+  <line x1="45" y1="100" x2="165" y2="100" stroke="url(#dashboardGradient)" stroke-width="2" opacity="0.5"/>
+  <line x1="45" y1="110" x2="165" y2="110" stroke="url(#dashboardGradient)" stroke-width="2" opacity="0.5"/>
+  <!-- Monitor stand -->
+  <rect x="85" y="140" width="30" height="15" rx="3" fill="url(#dashboardGradient)"/>
+  <rect x="70" y="155" width="60" height="5" rx="2" fill="url(#dashboardGradient)"/>
+</svg>
