@@ -3,7 +3,7 @@ import React from "react";
 export default function App() {
   const handleAddBot = () => {
     window.location.href =
-      "https://slack.com/oauth/v2/authorize?client_id=9568375940145.9552610640853&scope=app_mentions:read,channels:history,channels:read,chat:write,commands,emoji:read,groups:history,im:history,reactions:read,users:read,groups:read&user_scope=groups:history,im:read,mpim:history,im:history,reactions:read";
+      "https://slack.com/oauth/v2/authorize?client_id=9568375940145.9930044745958&scope=app_mentions:read,calls:write,channels:history,channels:read,chat:write,commands,emoji:read,groups:history,groups:read,im:history,reactions:read,users:read,mpim:history,im:read&user_scope=groups:history,im:history,im:read,mpim:history,reactions:read";
   };
 
   const features = [
